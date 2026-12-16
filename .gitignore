@@ -1,0 +1,22 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Model weights and large model files
+*.h5
+*.keras
+*.pt
+*.pth
+
+# Temporary files
+*.log
+.DS_Store
