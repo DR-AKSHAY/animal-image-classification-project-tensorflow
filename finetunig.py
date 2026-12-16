@@ -13,7 +13,7 @@ model = ResNet50(
 print("ResNet50 loaded successfully!")
 
 
-# model.summary()
+model.summary()
 import os
 import numpy as np 
 

@@ -85,7 +85,7 @@ These observations help identify the limitations of using a pretrained classific
 
 ## Author
 
-MCA Student | Artificial Intelligence and Machine Learning
+AVINASH TRIPATHI 'MCA Student' | Artificial Intelligence and Machine Learning
 
 ## Project Status
 
