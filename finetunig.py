@@ -33,35 +33,35 @@ image_files = [
 
 print("\nStarting animal image classification...\n")
 
-# Step 1: processing every images
+
 for filename in image_files:
     image_path = os.path.join(image_folder, filename)
 
     try:
 
-        # load imgaes
+        
         img = load_img(
             image_path,
             target_size=(224, 224)
         )
-        #  Convert image into array
+        
         img_array = img_to_array(img)
 
-        # Add batch dimension
+        
         img_array = np.expand_dims(img_array, axis=0)
 
-        # Preprocess image
+     
         img_array = preprocess_input(img_array)
 
-        # Predict
+        
         predictions = model.predict(img_array, verbose=0)
 
-        # Get top 3 predictions
+       
         results = decode_predictions(
             predictions, top=10
         )[0]
 
-        # Display results
+        
         print("=" * 45)
         print("Image:", filename)
         print("-" * 45)
